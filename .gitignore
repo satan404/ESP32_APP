@@ -1,0 +1,18 @@
+# ESP-IDF build artifacts
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Compiled binaries & logs (keep main/cjk16.bin embedded font!)
+*.elf
+*.map
+*.log
+!main/cjk16.bin
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
